@@ -1,8 +1,22 @@
-# Zero-Point-Energy-Field-Manipulator
-The Zero Point Energy Field Manipulator is a tractor beam-type object designed for handling hazardous materials and doing heavy lifting.
+# Zero-Point Energy Field Manipulator
 
-Zero-point energy (ZPE) is the lowest possible energy that a quantum mechanical system may have. Unlike in classical mechanics, quantum systems constantly fluctuate in their lowest energy state as described by the Heisenberg uncertainty principle.
+Standard issue from the Anomalous Materials lab. It picks up crates, radiators,
+paint cans and anything else that isn't bolted down, holds it in front of you,
+and launches it at whatever needs launching. It was built for handling
+hazardous samples. Most field reports involve sawblades.
 
-Therefore, even at absolute zero, atoms and molecules retain some vibrational motion. 
-Apart from atoms and molecules, the empty space of the vacuum also has these properties. 
-According to quantum field theory, the universe can be thought of not as isolated particles but continuous fluctuating fields: matter fields, whose quanta are fermions (i.e., leptons and quarks), and force fields, whose quanta are bosons (e.g., photons and gluons). All these fields have zero-point energy.
+## Operation
+
+- **Primary fire:** punt. Shoves the held or targeted object away, hard.
+- **Secondary fire:** grab. Pulls the object in and holds it until you fire or let go.
+- Won't lift people, vehicles, or anything anchored to the floor.
+
+## Known issues
+
+Report them in Issues. Pull requests welcome.
+
+---
+
+**What this actually is:** a test repository. I use it at work to demo GitHub
+webhooks, so the issues and pull requests here are opened on purpose to trigger
+events. There's no code to run.
